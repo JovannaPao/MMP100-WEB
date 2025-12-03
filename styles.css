@@ -1,0 +1,21 @@
+body{
+    background-color: #e6f2fd;
+color:coral
+}
+p{
+    font-size:medium;
+}
+p{
+    color: #000000
+}
+ul{
+    color: #000000
+}
+img,video{
+    max-width: 100%;
+    height:auto;
+}
+nav ul{
+    list-style:upper-roman;
+    margin:0;
+}
